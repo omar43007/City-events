@@ -1,0 +1,971 @@
+/* ===== Color and Font Variables ===== */
+:root {
+  --primary-color: #4e54c8;
+  --secondary-color: #8f94fb;
+  --accent-color: #ff6b6b;
+  --light-color: #f8f9fa;
+  --dark-color: #343a40;
+
+  /* Light Mode Variables */
+  --bg-color: #f8f9fa;
+  --text-color: #333;
+  --card-bg: #ffffff;
+  --header-text: #2c3e50;
+  --border-color: #dee2e6;
+  --shadow-color: rgba(0, 0, 0, 0.1);
+  --table-even-bg: var(--secondary-color);
+  --table-odd-bg: #ffffff;
+  --gradient-overlay: linear-gradient(
+    rgba(78, 84, 200, 0.7),
+    rgba(143, 148, 251, 0.7)
+  );
+}
+
+[data-bs-theme="dark"] {
+  /* Dark Mode Variables */
+  --bg-color: #1a1a1a;
+  --text-color: #e9ecef;
+  --card-bg: #2d2d2d;
+  --header-text: #f8f9fa;
+  --border-color: #495057;
+  --shadow-color: rgba(0, 0, 0, 0.3);
+  --table-even-bg: #3d3d3d;
+  --table-odd-bg: #2d2d2d;
+  --gradient-overlay: linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.8));
+}
+
+/* ===== Landing Page Section ===== */
+.doctor-name {
+  font-weight: bold;
+  font-size: 1.1rem;
+  color: #d1c4ff;
+  margin-left: 20px;
+}
+
+.navbar-dark .doctor-name {
+  color: #d1c4ff;
+}
+
+.doctor-name:hover {
+  color: #ffffff;
+  cursor: default;
+}
+
+.University-name {
+  font-weight: bold;
+  font-size: 1.1rem;
+  color: #d1c4ff;
+  margin-left: 20px;
+}
+
+.navbar-dark .University-name {
+  color: #d1c4ff;
+}
+
+.University-name:hover {
+  color: #ffffff;
+  cursor: default;
+}
+
+/* People Table */
+.custom-table {
+  margin: 50px auto;
+  max-width: 800px;
+  border-collapse: collapse;
+  box-shadow: 0 4px 8px var(--shadow-color);
+}
+
+.custom-table th,
+.custom-table td {
+  padding: 12px 20px;
+  text-align: center;
+  border: 1px solid var(--border-color);
+}
+
+.custom-table th {
+  background: var(--primary-color);
+  color: #fff;
+}
+
+.custom-table tr:nth-child(even) {
+  background: var(--table-even-bg);
+  color: var(--text-color);
+}
+
+.custom-table tr:nth-child(odd) {
+  background: var(--table-odd-bg);
+  color: var(--text-color);
+}
+
+/* Button Styles */
+.get-started-btn {
+  display: block;
+  width: 200px;
+  margin: 30px auto;
+  padding: 12px 0;
+  background: #6b5bff;
+  color: #fff;
+  text-align: center;
+  font-weight: bold;
+  border-radius: 8px;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+.get-started-btn:hover {
+  background: #4e54c8;
+  color: #fff;
+}
+
+/* ===== General Styles ===== */
+body {
+  font-family: "Cairo", sans-serif;
+  background-color: var(--bg-color);
+  color: var(--text-color);
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+.section-title {
+  text-align: center;
+  margin-bottom: 40px;
+  color: var(--header-text);
+  font-size: 2.5rem;
+  position: relative;
+}
+
+.section-title:after {
+  content: "";
+  display: block;
+  width: 80px;
+  height: 4px;
+  background: linear-gradient(
+    to right,
+    var(--primary-color),
+    var(--secondary-color)
+  );
+  margin: 15px auto;
+  border-radius: 2px;
+}
+
+/* ===== Navigation Bar ===== */
+.navbar {
+  background: linear-gradient(
+    135deg,
+    var(--primary-color) 0%,
+    var(--secondary-color) 100%
+  );
+  padding: 0.5rem 1rem;
+}
+
+.navbar-brand {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: white !important;
+  font-weight: 600;
+  font-size: 1.2rem;
+}
+
+.navbar-brand img {
+  height: 40px;
+  width: auto;
+  border-radius: 8px;
+  filter: brightness(0.9) contrast(0.9);
+  object-fit: cover;
+}
+
+.nav-link {
+  color: white !important;
+  font-weight: 600;
+}
+
+.navbar .container {
+  display: flex;
+  justify-content: space-around;
+  flex-wrap: inherit;
+  align-items: center;
+}
+
+/* ===== Page Headers (Common Style) ===== */
+.page-header,
+.page-header-about,
+.page-header-contact {
+  color: white;
+  padding: 100px 0;
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+/* Specific backgrounds for each page */
+.page-header {
+  background: var(--gradient-overlay),
+    url("https://images.pexels.com/photos/22705198/pexels-photo-22705198.jpeg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+.page-header-about {
+  background: var(--gradient-overlay),
+    url("https://images.unsplash.com/photo-1511578314322-379afb476865?ixlib=rb-4.0.3&auto=format&fit=crop&w=1350&q=80");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+.page-header-contact {
+  background: var(--gradient-overlay),
+    url("https://images.pexels.com/photos/8867429/pexels-photo-8867429.jpeg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+/* ===== Homepage ===== */
+.hero-section {
+  background: var(--gradient-overlay),
+    url("https://images.pexels.com/photos/31779458/pexels-photo-31779458.jpeg");
+  background-size: cover;
+  background-position: center;
+  color: white;
+  padding: 100px 0;
+  text-align: center;
+}
+
+.category-btn {
+  transition: all 0.3s ease;
+}
+
+.category-btn:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 20px var(--shadow-color);
+}
+
+/* ===== Cards (Common Style for Events and Team) ===== */
+.event-card,
+.team-card,
+.related-event-card {
+  transition: transform 0.3s ease;
+  margin-bottom: 20px;
+  border: none;
+  box-shadow: 0 5px 15px var(--shadow-color);
+  background-color: var(--card-bg);
+  color: var(--text-color);
+}
+
+.event-card:hover,
+.team-card:hover,
+.related-event-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 15px 30px var(--shadow-color);
+}
+
+/* ===== Events Page ===== */
+.filter-section {
+  background-color: var(--card-bg);
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 5px 15px var(--shadow-color);
+  margin-bottom: 30px;
+  color: var(--text-color);
+}
+
+.event-card img {
+  height: 200px;
+  width: 100%;
+  object-fit: cover;
+  border-top-left-radius: 0.5rem;
+  border-top-right-radius: 0.5rem;
+}
+
+.pagination {
+  justify-content: center;
+  margin-top: 30px;
+}
+
+/* ===== Event Details Page ===== */
+.event-header {
+  background-size: cover;
+  background-position: center;
+  color: white;
+  padding: 100px 0;
+  text-align: center;
+  margin-bottom: 40px;
+  position: relative;
+}
+
+.event-header::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: var(--gradient-overlay);
+}
+
+.event-header-content {
+  position: relative;
+  z-index: 1;
+}
+
+.event-details {
+  background-color: var(--card-bg);
+  border-radius: 10px;
+  box-shadow: 0 5px 15px var(--shadow-color);
+  padding: 30px;
+  margin-bottom: 30px;
+  color: var(--text-color);
+}
+
+.gallery-item {
+  margin-bottom: 15px;
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.gallery-item img {
+  transition: transform 0.3s ease;
+}
+
+.gallery-item:hover img {
+  transform: scale(1.05);
+}
+
+/* ===== Contact Page ===== */
+.contact-form,
+.contact-info {
+  background-color: var(--card-bg);
+  border-radius: 10px;
+  box-shadow: 0 5px 15px var(--shadow-color);
+  padding: 30px;
+  margin-bottom: 30px;
+  color: var(--text-color);
+}
+
+.info-item {
+  display: flex;
+  align-items: flex-start;
+  margin-bottom: 20px;
+}
+
+.info-icon {
+  background-color: var(--primary-color);
+  color: white;
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-left: 15px;
+  flex-shrink: 0;
+}
+
+.map-container {
+  border-radius: 10px;
+  overflow: hidden;
+  margin-bottom: 30px;
+}
+
+/* ===== About Page ===== */
+.mission-vision {
+  background-color: var(--card-bg);
+  border-radius: 15px;
+  box-shadow: 0 10px 30px var(--shadow-color);
+  padding: 40px;
+  margin-bottom: 50px;
+  border-top: 5px solid var(--primary-color);
+  color: var(--text-color);
+}
+
+.mission-vision .icon {
+  font-size: 3rem;
+  color: var(--primary-color);
+  margin-bottom: 20px;
+}
+
+.team-section {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 40px 20px;
+}
+
+.team-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 30px;
+}
+
+.team-card {
+  width: 280px;
+  height: 400px;
+  background: var(--card-bg);
+  border-radius: 15px;
+  box-shadow: 0 10px 20px var(--shadow-color);
+  transition: all 0.4s ease;
+  position: relative;
+  margin-bottom: 30px;
+}
+
+.team-image {
+  width: 100%;
+  height: 200px;
+  overflow: hidden;
+  position: relative;
+}
+
+.team-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.5s ease;
+}
+
+.team-card:hover .team-image img {
+  transform: scale(1.1);
+}
+
+.team-image:after {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(
+    to bottom,
+    transparent 0%,
+    rgba(0, 0, 0, 0.1) 100%
+  );
+}
+
+.team-content {
+  padding: 20px;
+  text-align: center;
+  position: relative;
+  z-index: 1;
+}
+
+.team-content h2 {
+  color: var(--header-text);
+  font-size: 1.4rem;
+  margin-bottom: 5px;
+  text-transform: capitalize;
+}
+
+.team-content h4 {
+  color: var(--primary-color);
+  font-size: 1rem;
+  margin-bottom: 15px;
+  font-weight: 500;
+  text-transform: capitalize;
+}
+
+.content-line {
+  width: 50px;
+  height: 2px;
+  background: linear-gradient(
+    to right,
+    var(--primary-color),
+    var(--header-text)
+  );
+  margin: 0 auto 15px;
+  border-radius: 1px;
+}
+
+.team-content p {
+  color: var(--text-color);
+  font-size: 0.9rem;
+  line-height: 1.5;
+  margin-bottom: 20px;
+  opacity: 0.8;
+}
+
+.team-overlay {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  opacity: 1;
+  transform: translateY(-15px);
+  transition: all 0.4s ease;
+}
+
+.team-social-icon {
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  background: var(--bg-color);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--primary-color);
+  transition: all 0.3s ease;
+  box-shadow: 0 2px 5px var(--shadow-color);
+  text-decoration: none;
+}
+
+.team-social-icon:hover {
+  background: var(--primary-color);
+  color: white;
+  transform: translateY(-3px);
+  box-shadow: 0 5px 10px rgba(52, 152, 219, 0.3);
+}
+
+.badge {
+  position: absolute;
+  top: 15px;
+  right: 15px;
+  background: #e74c3c;
+  color: white;
+  padding: 5px 10px;
+  border-radius: 20px;
+  font-size: 0.7rem;
+  font-weight: 600;
+  z-index: 2;
+}
+
+/* Different colors for badges based on card order */
+.team-card:nth-child(1) .badge {
+  background: linear-gradient(to right, var(--primary-color), #2980b9);
+}
+.team-card:nth-child(2) .badge {
+  background: linear-gradient(to right, #e74c3c, #c0392b);
+}
+.team-card:nth-child(3) .badge {
+  background: linear-gradient(to right, #2ecc71, #27ae60);
+}
+.team-card:nth-child(4) .badge {
+  background: linear-gradient(to right, #9b59b6, #8e44ad);
+}
+.team-card:nth-child(5) .badge {
+  background: linear-gradient(to right, #b6597e, #ad4444);
+}
+.team-card:nth-child(6) .badge {
+  background: linear-gradient(to right, #597ab6, #4449ad);
+}
+
+.policies-section {
+  background-color: var(--card-bg);
+  border-radius: 15px;
+  box-shadow: 0 10px 30px var(--shadow-color);
+  padding: 40px;
+  margin-bottom: 50px;
+  color: var(--text-color);
+}
+
+.policy-item {
+  margin-bottom: 30px;
+  padding: 25px;
+  background-color: var(--bg-color);
+  border-radius: 10px;
+  border-left: 4px solid var(--primary-color);
+  transition: all 0.3s ease;
+}
+
+.policy-item:hover {
+  box-shadow: 0 5px 15px var(--shadow-color);
+  transform: translateX(5px);
+}
+
+.policy-item h4 {
+  color: var(--primary-color);
+  margin-bottom: 15px;
+  display: flex;
+  align-items: center;
+}
+
+.policy-item h4 i {
+  margin-left: 10px;
+}
+
+.partners-section {
+  background-color: var(--card-bg);
+  border-radius: 15px;
+  box-shadow: 0 10px 30px var(--shadow-color);
+  padding: 40px;
+  margin-bottom: 50px;
+  color: var(--text-color);
+}
+
+.partner-logo {
+  filter: grayscale(100%);
+  opacity: 0.7;
+  transition: all 0.3s ease;
+  max-height: 80px;
+  margin: 20px auto;
+}
+
+.partner-logo:hover {
+  filter: grayscale(0%);
+  opacity: 1;
+}
+
+/* ===== Footer ===== */
+.footer {
+  background: linear-gradient(135deg, var(--dark-color) 0%, #495057 100%);
+  color: white;
+  padding: 60px 0 30px;
+  margin-top: 50px;
+  width: 100%;
+}
+
+.footer .container-fluid {
+  padding: 0;
+}
+
+.footer .container {
+  max-width: 100%;
+  padding: 0 15px;
+}
+
+/* ===== Social Icons (Common Style) ===== */
+.social-icon {
+  width: 40px;
+  height: 40px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background-color: rgba(255, 255, 255, 0.1);
+  border-radius: 50%;
+  margin: 0 5px;
+  transition: all 0.3s ease;
+  text-decoration: none;
+  color: white;
+}
+
+.social-icon:hover {
+  background-color: var(--primary-color);
+  transform: translateY(-3px);
+  color: white;
+}
+
+/* ===== Carousel Customization ===== */
+.carousel-item {
+  height: 500px;
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+.carousel-caption {
+  background: rgba(0, 0, 0, 0.6);
+  border-radius: 10px;
+  padding: 20px;
+  bottom: 20px;
+}
+
+.carousel-caption h3 {
+  font-size: 2rem;
+  margin-bottom: 10px;
+}
+
+.carousel-caption p {
+  font-size: 1.2rem;
+  margin-bottom: 15px;
+}
+
+/* ===== Responsive Design ===== */
+@media (max-width: 768px) {
+  .hero-section,
+  .page-header,
+  .page-header-about,
+  .page-header-contact,
+  .event-header {
+    padding: 60px 0;
+  }
+
+  .carousel-item {
+    height: 400px;
+  }
+
+  .carousel-caption h3 {
+    font-size: 1.5rem;
+  }
+
+  .carousel-caption p {
+    font-size: 1rem;
+  }
+
+  .team-container {
+    gap: 20px;
+  }
+
+  .team-card {
+    width: 100%;
+    max-width: 350px;
+  }
+
+  .section-title {
+    font-size: 2rem;
+  }
+
+  .mission-vision,
+  .team-section,
+  .policies-section,
+  .partners-section {
+    padding: 30px 20px;
+  }
+}
+
+/* Event Schedule Improvements */
+.schedule-item {
+  border: none;
+  border-right: 4px solid var(--primary-color);
+  margin-bottom: 15px;
+  border-radius: 10px;
+  transition: all 0.3s ease;
+  background: var(--bg-color);
+  padding: 15px;
+  color: var(--text-color);
+}
+
+.schedule-item:hover {
+  transform: translateX(5px);
+  box-shadow: 0 5px 15px var(--shadow-color);
+  border-right-color: var(--secondary-color);
+}
+
+.schedule-content {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+}
+
+.schedule-time {
+  display: flex;
+  align-items: center;
+  background: var(--primary-color);
+  color: white;
+  padding: 8px 15px;
+  border-radius: 25px;
+  min-width: 140px;
+  justify-content: center;
+  font-weight: 600;
+}
+
+.schedule-activity {
+  display: flex;
+  align-items: center;
+  flex: 1;
+  font-size: 1.1rem;
+  color: var(--header-text);
+}
+
+.schedule-time i,
+.schedule-activity i {
+  font-size: 0.9em;
+}
+
+/* Mobile Responsive Design */
+@media (max-width: 768px) {
+  .schedule-content {
+    flex-direction: column;
+    gap: 10px;
+    text-align: center;
+  }
+
+  .schedule-time {
+    min-width: auto;
+    width: 100%;
+    max-width: 200px;
+  }
+
+  .schedule-activity {
+    justify-content: center;
+  }
+}
+
+#langToggle {
+  background-size: 20px 15px;
+  background-repeat: no-repeat;
+  background-position: 10px center;
+  padding-left: 40px;
+}
+
+/* ===== DARK MODE ENHANCEMENTS ===== */
+
+/* Additional Dark Mode Specific Styles */
+[data-bs-theme="dark"] .custom-table {
+  border: 1px solid var(--border-color);
+}
+
+[data-bs-theme="dark"] .team-content p {
+  opacity: 0.9;
+}
+
+[data-bs-theme="dark"] .policy-item {
+  background-color: var(--card-bg);
+}
+
+[data-bs-theme="dark"] .schedule-item {
+  background: var(--card-bg);
+}
+
+/* Enhanced Dark Mode Text Colors - Fix for black text in dark mode */
+[data-bs-theme="dark"] .card {
+  background-color: var(--card-bg);
+  color: var(--text-color);
+  border-color: var(--border-color);
+}
+
+[data-bs-theme="dark"] .card-title,
+[data-bs-theme="dark"] .card-text,
+[data-bs-theme="dark"] .text-muted {
+  color: var(--text-color) !important;
+}
+
+[data-bs-theme="dark"] .text-muted {
+  opacity: 0.8;
+}
+
+[data-bs-theme="dark"] .btn-outline-primary {
+  color: var(--text-color);
+  border-color: var(--primary-color);
+}
+
+[data-bs-theme="dark"] .btn-outline-primary:hover {
+  background-color: var(--primary-color);
+  color: white;
+}
+
+[data-bs-theme="dark"] .form-control {
+  background-color: var(--card-bg);
+  color: var(--text-color);
+  border-color: var(--border-color);
+}
+
+[data-bs-theme="dark"] .form-control:focus {
+  background-color: var(--card-bg);
+  color: var(--text-color);
+  border-color: var(--primary-color);
+}
+
+[data-bs-theme="dark"] .form-label {
+  color: var(--text-color);
+}
+
+/* Carousel text improvements for dark mode */
+[data-bs-theme="dark"] .carousel-caption h2,
+[data-bs-theme="dark"] .carousel-caption p,
+[data-bs-theme="dark"] .carousel-caption .event-info p {
+  color: white !important;
+  text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.8);
+}
+
+/* Event header text improvements */
+[data-bs-theme="dark"] .event-header-content h1,
+[data-bs-theme="dark"] .event-header-content p {
+  color: white !important;
+  text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.8);
+}
+
+/* Footer text improvements */
+[data-bs-theme="dark"] .footer,
+[data-bs-theme="dark"] .footer h5,
+[data-bs-theme="dark"] .footer p,
+[data-bs-theme="dark"] .footer a,
+[data-bs-theme="dark"] .footer li,
+[data-bs-theme="dark"] .footer address {
+  color: #e9ecef !important;
+}
+
+[data-bs-theme="dark"] .footer a:hover {
+  color: white !important;
+}
+
+/* Button text improvements */
+[data-bs-theme="dark"] .btn-light {
+  background-color: var(--card-bg);
+  color: var(--text-color);
+  border-color: var(--border-color);
+}
+
+[data-bs-theme="dark"] .btn-light:hover {
+  background-color: var(--primary-color);
+  color: white;
+  border-color: var(--primary-color);
+}
+
+/* Event card text improvements */
+[data-bs-theme="dark"] .event-card,
+[data-bs-theme="dark"] .event-card .card-body,
+[data-bs-theme="dark"] .event-card .card-title,
+[data-bs-theme="dark"] .event-card .card-text,
+[data-bs-theme="dark"] .event-card small {
+  color: var(--text-color) !important;
+}
+
+/* Table text improvements */
+[data-bs-theme="dark"] .custom-table,
+[data-bs-theme="dark"] .custom-table th,
+[data-bs-theme="dark"] .custom-table td {
+  color: var(--text-color) !important;
+}
+
+/* Filter section text improvements */
+[data-bs-theme="dark"] .filter-section,
+[data-bs-theme="dark"] .filter-section label {
+  color: var(--text-color) !important;
+}
+
+/* Event details page text improvements */
+[data-bs-theme="dark"] .event-details,
+[data-bs-theme="dark"] .event-details h4,
+[data-bs-theme="dark"] .event-details p,
+[data-bs-theme="dark"] .event-details li {
+  color: var(--text-color) !important;
+}
+
+/* About page text improvements */
+[data-bs-theme="dark"] .mission-vision,
+[data-bs-theme="dark"] .policies-section,
+[data-bs-theme="dark"] .partners-section,
+[data-bs-theme="dark"] .team-content h2,
+[data-bs-theme="dark"] .team-content h4,
+[data-bs-theme="dark"] .team-content p {
+  color: var(--text-color) !important;
+}
+
+/* Contact page text improvements */
+[data-bs-theme="dark"] .contact-form,
+[data-bs-theme="dark"] .contact-info,
+[data-bs-theme="dark"] .contact-info h5,
+[data-bs-theme="dark"] .contact-info p {
+  color: var(--text-color) !important;
+}
+
+/* Additional comprehensive dark mode fixes */
+[data-bs-theme="dark"] .section-title {
+  color: var(--header-text);
+}
+
+[data-bs-theme="dark"] .schedule-activity {
+  color: var(--header-text);
+}
+
+[data-bs-theme="dark"] .content-line {
+  background: linear-gradient(
+    to right,
+    var(--primary-color),
+    var(--header-text)
+  );
+}
+
+/* Ensure all text elements use the correct color variables */
+[data-bs-theme="dark"] h1,
+[data-bs-theme="dark"] h2,
+[data-bs-theme="dark"] h3,
+[data-bs-theme="dark"] h4,
+[data-bs-theme="dark"] h5,
+[data-bs-theme="dark"] h6 {
+  color: var(--header-text);
+}
+
+[data-bs-theme="dark"] p,
+[data-bs-theme="dark"] span,
+[data-bs-theme="dark"] div {
+  color: var(--text-color);
+}

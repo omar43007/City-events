@@ -1,0 +1,503 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+  <head>
+    <!-- Meta tags for character encoding and responsive design -->
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <!-- Dynamic page title with bilingual support -->
+    <title
+      data-lang-ar="تفاصيل الفعالية - دليل فعاليات المدينة"
+      data-lang-en="Event Details - City Events Guide"
+    >
+      تفاصيل الفعالية - دليل فعاليات المدينة
+    </title>
+
+    <!-- Bootstrap CSS Framework -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+
+    <!-- Google Fonts - Cairo (supports Arabic and Latin characters) -->
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Font Awesome Icons -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+
+    <!-- Custom CSS Styles -->
+    <link rel="stylesheet" href="assets/css/styles.css" />
+
+    <!-- Website Favicon -->
+    <link
+      rel="icon"
+      type="image/png"
+      href="assets/img/Brown Yellow Elegant Jewelry Logo.png"
+    />
+  </head>
+
+  <body>
+    <!-- Navigation Bar -->
+    <nav class="navbar navbar-expand-lg navbar-dark sticky-top">
+      <div class="container">
+        <!-- Brand Logo and Name -->
+        <a class="navbar-brand" href="index.html">
+          <img
+            src="assets/img/Brown Yellow Elegant Jewelry Logo.png"
+            alt="Guide Logo"
+            class="d-inline-block align-text-top me-2"
+          />
+          <span
+            data-lang-ar="دليل فعاليات المدينة"
+            data-lang-en="City Events Guide"
+            >دليل فعاليات المدينة</span
+          >
+        </a>
+
+        <!-- Mobile Navigation Toggle Button -->
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#navbarNav"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <!-- Navigation Menu -->
+        <div class="collapse navbar-collapse" id="navbarNav">
+          <ul class="navbar-nav ms-auto">
+            <li class="nav-item">
+              <a
+                class="nav-link active"
+                href="index.html"
+                data-lang-ar="الرئيسية"
+                data-lang-en="Home"
+                >الرئيسية</a
+              >
+            </li>
+            <li class="nav-item">
+              <a
+                class="nav-link"
+                href="events.html"
+                data-lang-ar="الفعاليات"
+                data-lang-en="Events"
+                >الفعاليات</a
+              >
+            </li>
+            <li class="nav-item">
+              <a
+                class="nav-link"
+                href="about.html"
+                data-lang-ar="عن الدليل"
+                data-lang-en="About"
+                >عن الدليل</a
+              >
+            </li>
+            <li class="nav-item">
+              <a
+                class="nav-link"
+                href="contact.html"
+                data-lang-ar="اتصل بنا"
+                data-lang-en="Contact"
+                >اتصل بنا</a
+              >
+            </li>
+          </ul>
+
+          <!-- Language Toggle Button -->
+          <button id="langToggle" class="btn btn-outline-light ms-3">
+            English
+          </button>
+          <button id="themeToggle" class="btn btn-outline-light ms-3">
+            🌙
+          </button>
+        </div>
+      </div>
+    </nav>
+
+    <!-- Event Header Section -->
+    <section class="event-header" id="eventHeader">
+      <div class="container event-header-content">
+        <!-- Event Title -->
+        <h1
+          class="display-4 fw-bold mb-3"
+          id="eventTitle"
+          data-lang-ar="عنوان الفعالية"
+          data-lang-en="Event Title"
+        >
+          عنوان الفعالية
+        </h1>
+
+        <!-- Event Date and Location -->
+        <p
+          class="lead mb-4"
+          id="eventDateLocation"
+          data-lang-ar="التاريخ والموقع"
+          data-lang-en="Date & Location"
+        >
+          التاريخ والموقع
+        </p>
+
+        <!-- Action Buttons -->
+        <div>
+          <button
+            class="btn btn-light me-2"
+            id="addToCalendar"
+            data-lang-ar="أضف إلى التقويم"
+            data-lang-en="Add to Calendar"
+          >
+            <i class="fas fa-calendar-plus me-1"></i> أضف إلى التقويم
+          </button>
+          <button
+            class="btn btn-outline-light"
+            id="shareEvent"
+            data-lang-ar="مشاركة"
+            data-lang-en="Share"
+          >
+            <i class="fas fa-share-alt me-1"></i> مشاركة
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Event Details Section -->
+    <section class="container">
+      <div class="row">
+        <!-- Main Content Column -->
+        <div class="col-lg-8">
+          <!-- Event Description -->
+          <div class="event-details">
+            <h3
+              class="mb-4"
+              data-lang-ar="عن الفعالية"
+              data-lang-en="About the Event"
+            >
+              عن الفعالية
+            </h3>
+            <p
+              id="eventDescription"
+              data-lang-ar="معرض يضم أعمالاً فنية..."
+              data-lang-en="An exhibition featuring modern artworks..."
+            >
+              معرض يضم أعمالاً فنية معاصرة لفنانين محليين ودوليين.
+            </p>
+
+            <!-- Additional Details -->
+            <h5
+              class="mt-5 mb-3"
+              data-lang-ar="تفاصيل إضافية"
+              data-lang-en="Additional Details"
+            >
+              تفاصيل إضافية
+            </h5>
+            <div class="row">
+              <!-- Left Column Details -->
+              <div class="col-md-6">
+                <p>
+                  <strong
+                    ><i class="fas fa-clock me-2"></i
+                    ><span data-lang-ar="الوقت:" data-lang-en="Time:">
+                      الوقت:</span
+                    ></strong
+                  >
+                  <span id="eventTime">6 مساءً</span>
+                </p>
+                <p>
+                  <strong
+                    ><i class="fas fa-ticket-alt me-2"></i
+                    ><span data-lang-ar="التكلفة:" data-lang-en="Cost:">
+                      التكلفة:</span
+                    ></strong
+                  >
+                  <span id="eventCost">مجاني</span>
+                </p>
+              </div>
+
+              <!-- Right Column Details -->
+              <div class="col-md-6">
+                <p>
+                  <strong
+                    ><i class="fas fa-users me-2"></i
+                    ><span
+                      data-lang-ar="الفئة المستهدفة:"
+                      data-lang-en="Audience:"
+                    >
+                      الفئة المستهدفة:</span
+                    ></strong
+                  >
+                  <span id="eventAudience">الجميع</span>
+                </p>
+                <p>
+                  <strong
+                    ><i class="fas fa-phone me-2"></i
+                    ><span data-lang-ar="للاستفسار:" data-lang-en="Contact:">
+                      للاستفسار:</span
+                    ></strong
+                  >
+                  <span id="eventContact">00966 123456789</span>
+                </p>
+              </div>
+            </div>
+
+            <!-- Event Schedule -->
+            <div class="mt-5">
+              <h5
+                class="mb-3"
+                data-lang-ar="برنامج الفعالية"
+                data-lang-en="Event Schedule"
+              >
+                برنامج الفعالية
+              </h5>
+              <div class="schedule-container">
+                <ul class="list-group" id="eventSchedule">
+                  <li
+                    class="list-group-item"
+                    data-lang-ar="الافتتاح الساعة 6 مساءً"
+                    data-lang-en="Opening at 6 PM"
+                  >
+                    الافتتاح الساعة 6 مساءً
+                  </li>
+                </ul>
+              </div>
+            </div>
+          </div>
+
+          <!-- Photo Gallery -->
+          <div class="event-details">
+            <h3 class="mb-4" data-lang-ar="معرض الصور" data-lang-en="Gallery">
+              معرض الصور
+            </h3>
+            <div class="row" id="eventGallery"></div>
+          </div>
+        </div>
+
+        <!-- Sidebar Column -->
+        <div class="col-lg-4">
+          <!-- Location Information -->
+          <div class="event-details">
+            <h3 class="mb-4" data-lang-ar="الموقع" data-lang-en="Location">
+              الموقع
+            </h3>
+            <div class="mb-4">
+              <img
+                src="assets/img/map.png"
+                class="img-fluid rounded shadow-sm"
+                alt="Location Map"
+                style="object-fit: cover; height: 300px; width: 100%"
+              />
+            </div>
+            <p
+              id="eventAddress"
+              data-lang-ar="المتحف الوطني، المدينة"
+              data-lang-en="National Museum, City"
+            >
+              المتحف الوطني، المدينة
+            </p>
+            <a
+              href="#"
+              class="btn btn-outline-primary w-100"
+              data-lang-ar="احصل على الاتجاهات"
+              data-lang-en="Get Directions"
+            >
+              <i class="fas fa-directions me-1"></i> احصل على الاتجاهات
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer Section -->
+    <footer class="footer">
+      <div class="container">
+        <div class="row">
+          <!-- About Section -->
+          <div class="col-lg-4 col-md-6 mb-4">
+            <h5
+              data-lang-ar="دليل فعاليات المدينة"
+              data-lang-en="City Events Guide"
+            >
+              دليل فعاليات المدينة
+            </h5>
+            <p
+              data-lang-ar="منصة شاملة للتعرف على جميع الفعاليات والأنشطة المقامة في المدينة. نحن نعمل على جمع كل ما يهمك في مكان واحد."
+              data-lang-en="A comprehensive platform to discover all events and activities in the city. We collect what matters to you in one place."
+            >
+              منصة شاملة للتعرف على جميع الفعاليات والأنشطة المقامة في المدينة.
+              نحن نعمل على جمع كل ما يهمك في مكان واحد.
+            </p>
+            <!-- Social Media Links -->
+            <div class="social-icons mt-3">
+              <a href="#" class="social-icon"
+                ><i class="fab fa-facebook-f"></i
+              ></a>
+              <a href="#" class="social-icon"><i class="fab fa-twitter"></i></a>
+              <a href="#" class="social-icon"
+                ><i class="fab fa-instagram"></i
+              ></a>
+              <a href="#" class="social-icon"><i class="fab fa-youtube"></i></a>
+            </div>
+          </div>
+
+          <!-- Quick Links Section -->
+          <div class="col-lg-2 col-md-6 mb-4">
+            <h5 data-lang-ar="روابط سريعة" data-lang-en="Quick Links">
+              روابط سريعة
+            </h5>
+            <ul class="list-unstyled">
+              <li>
+                <a
+                  href="index.html"
+                  class="text-white"
+                  data-lang-ar="الرئيسية"
+                  data-lang-en="Home"
+                  >الرئيسية</a
+                >
+              </li>
+              <li>
+                <a
+                  href="events.html"
+                  class="text-white"
+                  data-lang-ar="الفعاليات"
+                  data-lang-en="Events"
+                  >الفعاليات</a
+                >
+              </li>
+              <li>
+                <a
+                  href="about.html"
+                  class="text-white"
+                  data-lang-ar="عن الدليل"
+                  data-lang-en="About"
+                  >عن الدليل</a
+                >
+              </li>
+              <li>
+                <a
+                  href="contact.html"
+                  class="text-white"
+                  data-lang-ar="اتصل بنا"
+                  data-lang-en="Contact"
+                  >اتصل بنا</a
+                >
+              </li>
+            </ul>
+          </div>
+
+          <!-- Categories Section -->
+          <div class="col-lg-3 col-md-6 mb-4">
+            <h5
+              data-lang-ar="الفعاليات حسب التصنيف"
+              data-lang-en="Events by Category"
+            >
+              الفعاليات حسب التصنيف
+            </h5>
+            <ul class="list-unstyled">
+              <li>
+                <a
+                  href="events.html?category=ثقافة"
+                  class="text-white"
+                  data-lang-ar="فعاليات ثقافية"
+                  data-lang-en="Cultural Events"
+                  >فعاليات ثقافية</a
+                >
+              </li>
+              <li>
+                <a
+                  href="events.html?category=رياضة"
+                  class="text-white"
+                  data-lang-ar="فعاليات رياضية"
+                  data-lang-en="Sports Events"
+                  >فعاليات رياضية</a
+                >
+              </li>
+              <li>
+                <a
+                  href="events.html?category=موسيقى"
+                  class="text-white"
+                  data-lang-ar="فعاليات موسيقية"
+                  data-lang-en="Music Events"
+                  >فعاليات موسيقية</a
+                >
+              </li>
+              <li>
+                <a
+                  href="events.html?category=تعليم"
+                  class="text-white"
+                  data-lang-ar="فعاليات تعليمية"
+                  data-lang-en="Educational Events"
+                  >فعاليات تعليمية</a
+                >
+              </li>
+            </ul>
+          </div>
+
+          <!-- Contact Information -->
+          <div class="col-lg-3 col-md-6 mb-4">
+            <h5 data-lang-ar="تواصل معنا" data-lang-en="Contact Us">
+              تواصل معنا
+            </h5>
+            <address>
+              <p
+                data-lang-ar="الساحة الاموين، دمشق"
+                data-lang-en="Al-Amouin Square, Damascus"
+              >
+                <i class="fas fa-map-marker-alt me-2"></i> الساحة الاموين، دمشق
+              </p>
+              <p><i class="fas fa-phone me-2"></i> 00966123456789</p>
+              <p><i class="fas fa-envelope me-2"></i> info@cityevents.com</p>
+            </address>
+          </div>
+        </div>
+
+        <!-- Footer Divider -->
+        <hr class="mt-0 mb-4" />
+
+        <!-- Copyright and Legal Links -->
+        <div class="row">
+          <div class="col-md-6">
+            <p
+              class="mb-0"
+              data-lang-ar="&copy; 2025 دليل فعاليات المدينة. جميع الحقوق محفوظة."
+              data-lang-en="&copy; 2025 City Events Guide. All rights reserved."
+            >
+              &copy; 2025 دليل فعاليات المدينة. جميع الحقوق محفوظة.
+            </p>
+          </div>
+          <div class="col-md-6 text-md-end">
+            <a
+              href="#"
+              class="text-white me-3"
+              data-lang-ar="شروط الاستخدام"
+              data-lang-en="Terms of Use"
+              >شروط الاستخدام</a
+            >
+            <a
+              href="#"
+              class="text-white"
+              data-lang-ar="سياسة الخصوصية"
+              data-lang-en="Privacy Policy"
+              >سياسة الخصوصية</a
+            >
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <!-- JavaScript Libraries -->
+    <!-- Bootstrap JavaScript Bundle (includes Popper) -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+
+    <!-- Language Management Script -->
+    <script src="assets/js/lang.js"></script>
+
+    <!-- Main Application Script -->
+    <script src="assets/js/main.js"></script>
+  </body>
+</html>
